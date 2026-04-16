@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Sensor &amp; Location Demo"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <!-- ── ACCELEROMETER SECTION ── -->
+    <TextView
+        android:id="@+id/tvSensorHeading"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="ACCELEROMETER"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#1976D2"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvX"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="X: --"
+        android:textSize="16sp"
+        android:padding="8dp"
+        android:background="#E3F2FD"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSensorHeading"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvY"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Y: --"
+        android:textSize="16sp"
+        android:padding="8dp"
+        android:background="#E8F5E9"
+        android:layout_marginTop="6dp"
+        app:layout_constraintTop_toBottomOf="@id/tvX"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvZ"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Z: --"
+        android:textSize="16sp"
+        android:padding="8dp"
+        android:background="#FFF3E0"
+        android:layout_marginTop="6dp"
+        app:layout_constraintTop_toBottomOf="@id/tvY"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ── GPS SECTION ── -->
+    <TextView
+        android:id="@+id/tvGpsHeading"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="GPS LOCATION"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#388E3C"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/tvZ"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Buttons -->
+    <TextView
+        android:id="@+id/tvLocation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="#F3E5F5"
+        android:padding="10dp"
+        android:text="Latitude: --\nLongitude: --\nAltitude: --"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvGpsHeading" />
+
+    <Button
+        android:id="@+id/btnGetLocation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Get GPS Location"
+        android:backgroundTint="#388E3C"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvLocation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Status / Feedback -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Status: Ready"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:padding="8dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/btnGetLocation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

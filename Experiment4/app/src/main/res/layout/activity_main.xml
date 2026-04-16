@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Status TextView to display event feedback -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Interact with buttons or gesture area"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="12dp"
+        android:background="#E8F5E9"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Button 1: Simple Click -->
+    <Button
+        android:id="@+id/btnClick"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#1976D2"
+        android:text="Click Button"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvStatus" />
+
+    <!-- Button 2: Long Press -->
+    <Button
+        android:id="@+id/btnLongPress"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Long Press Button"
+        android:backgroundTint="#388E3C"
+        app:layout_constraintTop_toBottomOf="@id/btnClick"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Button 3: Double Tap (handled via GestureDetector) -->
+    <Button
+        android:id="@+id/btnDoubleTap"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Double Tap Button"
+        android:backgroundTint="#F57C00"
+        app:layout_constraintTop_toBottomOf="@id/btnLongPress"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Button 4: Reset -->
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Reset Status"
+        android:backgroundTint="#C62828"
+        app:layout_constraintTop_toBottomOf="@id/btnDoubleTap"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Gesture Area: detects swipe, fling, tap, long press -->
+    <TextView
+        android:id="@+id/gestureArea"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:text="Gesture Area\n(Tap / Double Tap / Swipe / Fling / Long Press here)"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:background="#E3F2FD"
+        app:layout_constraintTop_toBottomOf="@id/btnReset"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
